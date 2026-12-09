@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "no-more-shorts",
+  "version": "0.1",
+  "description": "fuck shorts",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "my-extension@example.org"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

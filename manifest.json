@@ -5,7 +5,10 @@
   "description": "fuck shorts",
   "browser_specific_settings": {
     "gecko": {
-      "id": "my-extension@example.org"
+      "id": "no-more-shorts@dlc-enterprise.org",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   },
   "content_scripts": [
